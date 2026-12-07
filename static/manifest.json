@@ -59,13 +59,13 @@
   "screenshots": [
     {
       "src": "icons/desktop_screenshot.png",
-      "sizes": "1920x1080",
+      "sizes": "1909x1137",
       "type": "image/png",
       "label": ""
     },
     {
       "src": "icons/mobile_screenshot.png",
-      "sizes": "1080x1920",
+      "sizes": "529x867",
       "type": "image/png",
       "form_factor": "wide",
       "label": ""
