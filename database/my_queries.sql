@@ -124,3 +124,14 @@ INSERT INTO cars(make,model,year,hyperlink,about,image)
     "The Honda Accord VII is a high-performance sedan known for its v-tec engine and tuning capabilities.",
     "https://www.auto-data.net/images/f78/Honda-Accord-VII.jpg"
     );  
+
+
+    INSERT INTO cars(make,model,year,hyperlink,about,image)
+   VALUES (
+    "Mercedes-Benz",
+    "SLS AMG",
+    "2013",
+    "https://www.auto-data.net/en/mercedes-benz-sls-amg-coupe-c197-black-series-6.2-v8-631hp-amg-speedshift-dct-33858",
+    "known for its amazing top speed and take off",
+    "https://www.auto-data.net/images/f116/Mercedes-Benz-SLS-AMG-Coupe-C197_2.jpg"
+    );  

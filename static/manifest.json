@@ -65,7 +65,7 @@
     },
     {
       "src": "icons/mobile_screenshot.png",
-      "sizes": "529x867",
+      "sizes": "529x8671",
       "type": "image/png",
       "form_factor": "wide",
       "label": ""
